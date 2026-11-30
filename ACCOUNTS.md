@@ -4,7 +4,7 @@
 
 共 **2** 个账号：
 
-1. [@_IUofficial](https://x.com/_IUofficial)) — id `1679698342283186177`
-2. [@iuedelweiss](https://x.com/iuedelweiss) — id `2926712868`
+1. [@_IUofficial](https://x.com/_IUofficial)) — id `1024486566096326656`
+2. [@iuedelweiss](https://x.com/iuedelweiss) — id `1535904350002094080`
 
 机器可读副本在 `data/state/state.json` → `accounts`。
